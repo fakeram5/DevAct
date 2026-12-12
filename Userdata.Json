@@ -149,7 +149,7 @@
 {
         "device_id": "93c6b25fa4bd3481",
         "key": "800118704",
-        "expirydate": "09-12-2026",
+        "expirydate": "12-01-2027",
         "Allowoffline": false
     },
 {
@@ -486,6 +486,12 @@
         "device_id": "6bb0e9d7fd2d716c",
         "key": "800035782",
         "expirydate": "09-01-2027",
+        "Allowoffline": false
+    },
+{
+        "device_id": "950a5eebc52f976e",
+        "key": "800004541",
+        "expirydate": "12-01-2027",
         "Allowoffline": false
     },
 ]
