@@ -84,22 +84,17 @@
         "expirydate": "26-12-2026",
         "Allowoffline": false
     },
+
 {
-        "device_id": "6efb82527244af5e",
-        "key": "600043589",
-        "expirydate": "26-12-2026",
-        "Allowoffline": false
-    },
-{
-        "device_id": "5f84c0da5a37d894",
+        "device_id": "706d335dcb3523c7",
         "key": "800124337",
-        "expirydate": "26-12-2026",
+        "expirydate": "26-01-2027",
         "Allowoffline": false
     },
 {
-        "device_id": "6c192b0990cd7e83",
+        "device_id": "2136cd410dc0b6a7",
         "key": "800124145",
-        "expirydate": "26-12-2026",
+        "expirydate": "26-01-2027",
         "Allowoffline": false
     },
 {
@@ -500,12 +495,7 @@
         "expirydate": "17-01-2027",
         "Allowoffline": false
     },
-    {
-        "device_id": "2136cd410dc0b6a7",
-        "key": "6000277555",
-        "expirydate": "25-12-2026",
-        "Allowoffline": false
-    },
+
     {
         "device_id": "1fe7e16160049834",
         "key": "8000825577",
@@ -528,6 +518,12 @@
         "device_id": "26ae780729358f06",
         "key": "22081",
         "expirydate": "26-12-2026",
+        "Allowoffline": false
+    },
+        {
+        "device_id": "04f1adc958439e33",
+        "key": "800139368",
+        "expirydate": "26-01-2027",
         "Allowoffline": false
     },
 ]
